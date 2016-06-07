@@ -44,15 +44,15 @@ Method: GET
 **Create a theft**  
 
 Body:  
-  `{
-    "theft": {
-        "description": "vid vattenpölen",
-        "time": "2002-12-02",
-        "latitude": "56.741924",
-        "longitude": "15.933407",
-        "tags": [
-            { "name": "katt" },
-            { "name": "hund" }
-        ]
-    }
-}`
+    `{
+        "theft": {
+            "description": "vid vattenpölen",
+            "time": "2002-12-02",
+            "latitude": "56.741924",
+            "longitude": "15.933407",
+            "tags": [
+                { "name": "katt" },
+                { "name": "hund" }
+            ]
+        }
+    }`
