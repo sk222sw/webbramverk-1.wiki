@@ -91,4 +91,14 @@ Url: https://bike-theft.herokuapp.com/api/tags
 Method: GET  
 
 **Get one tag**  
-Url: https://bike-theft.herokuapp.com/api/tags/:id
+Url: https://bike-theft.herokuapp.com/api/tags/:id  
+Method: GET  
+
+**Get all creators**  
+Url: https://bike-theft.herokuapp.com/api/creators  
+Method: GET  
+
+**Get one creator**  
+Url: https://bike-theft.herokuapp.com/api/creator/:id  
+Method: GET  
+
