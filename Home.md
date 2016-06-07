@@ -49,6 +49,10 @@ Url: https://bike-theft.herokuapp.com/api/thefts?limit=2&offset=3
 Url: https://bike-theft.herokuapp.com/api/thefts?description={{description}}  
 Method: GET  
 
+**Search for nearby thefts (from latitude and longitude)**  
+Url https://bike-theft.herokuapp.com/api/thefts?thefts_near={{latitude}},{{longitude}}  
+Method: GET  
+
 **Get one theft**  
 URL: https://bike-theft.herokuapp.com/api/thefts/:id
 Method: GET
