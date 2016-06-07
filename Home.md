@@ -62,9 +62,9 @@ Body:
 URL: https://bike-theft.herokuapp.com/api/thefts/:id  
 Method: DELETE
 
-**Update a theft**
-URL: https://bike-theft.herokuapp.com/api/thefts/:id
-Method: PUT
+**Update a theft**  
+URL: https://bike-theft.herokuapp.com/api/thefts/:id  
+Method: PUT  
 Body:  
 `{
     "theft": {
