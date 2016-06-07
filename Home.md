@@ -28,8 +28,31 @@ This returns a something like this `{"jwt":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9
 
 ## API End points
 
-**Get all thefts**
+To use the API these headers should be included:  
+Content-Type: application/json  
+API-key: your_api_key 
+Authorization: Bearer your_web_token
 
+**Get all thefts**  
 URL: https://bike-theft.herokuapp.com/api/thefts  
 Method: GET  
-Headers: Content-Type: application/json, API-key: Z-QJ43o-1yrXmb_NRFJCtQ
+
+**Get one theft**  
+URL: https://bike-theft.herokuapp.com/api/thefts/:id
+Method: GET
+
+**Create a theft**  
+
+Body:
+    {
+    "theft": {
+        "description": "vid vattenpölen",
+        "time": "2002-12-02",
+        "latitude": "56.741924",
+        "longitude": "15.933407",
+        "tags": [
+            { "name": "katt" },
+            { "name": "hund" }
+        ]
+    }
+}
