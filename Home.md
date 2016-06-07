@@ -37,6 +37,18 @@ Authorization: Bearer your_web_token
 URL: https://bike-theft.herokuapp.com/api/thefts  
 Method: GET  
 
+**Limit and offset**  
+Parameters that can be used when fetching all thefts.  
+Limit = How many thefts that will be returned  
+Offset = Pagination  
+Url: https://bike-theft.herokuapp.com/api/thefts?limit=2  
+Url: https://bike-theft.herokuapp.com/api/thefts?offset=2  
+Url: https://bike-theft.herokuapp.com/api/thefts?limit=2&offset=3  
+
+**Search by theft description**  
+Url: https://bike-theft.herokuapp.com/api/thefts?description={{description}}  
+Method: GET  
+
 **Get one theft**  
 URL: https://bike-theft.herokuapp.com/api/thefts/:id
 Method: GET
