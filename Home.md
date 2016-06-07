@@ -42,7 +42,8 @@ URL: https://bike-theft.herokuapp.com/api/thefts/:id
 Method: GET
 
 **Create a theft**  
-
+URL: https://bike-theft.herokuapp.com/api/thefts/
+Method: POST  
 Body:  
     `{
         "theft": {
