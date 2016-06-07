@@ -57,3 +57,23 @@ Body:
             ]
         }
     }`
+
+**Delete a theft**
+URL: https://bike-theft.herokuapp.com/api/thefts/:id  
+Method: DELETE
+
+**Update a theft**
+URL: https://bike-theft.herokuapp.com/api/thefts/:id
+Method: PUT
+Body:  
+`{
+    "theft": {
+        "description": "en uppdaterad stöld",
+        "time": "2003-12-02",
+        "latitude": "55.741924",
+        "longitude": "18.933407",
+        "tags": [
+            { "name": "mörkt" }
+        ]
+    }
+}`
