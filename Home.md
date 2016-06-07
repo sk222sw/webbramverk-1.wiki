@@ -30,7 +30,7 @@ This returns a something like this `{"jwt":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9
 
 To use the API these headers should be included:  
 Content-Type: application/json  
-API-key: your_api_key 
+API-key: your_api_key  
 Authorization: Bearer your_web_token
 
 **Get all thefts**  
@@ -94,11 +94,22 @@ Method: GET
 Url: https://bike-theft.herokuapp.com/api/tags/:id  
 Method: GET  
 
+**Get thefts by tag**  
+Url: https://bike-theft.herokuapp.com/api/tags/:id/thefts  
+Method: GET  
+
 **Get all creators**  
 Url: https://bike-theft.herokuapp.com/api/creators  
 Method: GET  
 
 **Get one creator**  
-Url: https://bike-theft.herokuapp.com/api/creator/:id  
+Url: https://bike-theft.herokuapp.com/api/creators/:id  
 Method: GET  
 
+**Get all positions**  
+Url: https://bike-theft.herokuapp.com/api/positions  
+Method: GET  
+
+**Get one position**
+Url: https://bike-theft.herokuapp.com/api/positions/:id  
+Method: GET  
