@@ -43,8 +43,8 @@ Method: GET
 
 **Create a theft**  
 
-Body:
-    {
+Body:  
+  `{
     "theft": {
         "description": "vid vattenpölen",
         "time": "2002-12-02",
@@ -55,4 +55,4 @@ Body:
             { "name": "hund" }
         ]
     }
-}
+}`
