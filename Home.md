@@ -24,3 +24,4 @@ body: `{
     }
 }`
 
+This returns a something like this `{"jwt":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE0NjU0MjI5NDksInN1YiI6MX0.c7vUkVpoFdHh2yvX1TBFHlXg1HbfwilQ50gvhQalVmU"}`
