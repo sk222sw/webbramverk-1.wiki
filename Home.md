@@ -13,6 +13,8 @@ email: so@nny.com
 password: hej  
 API-key: Z-QJ43o-1yrXmb_NRFJCtQ
 
+### Fetch a JSON Web Token
+
 URL: https://bike-theft.herokuapp.com/knock/auth_token  
 Method: POST  
 body: `{  
@@ -22,6 +24,3 @@ body: `{
     }
 }`
 
-
-testuser@test.com
-test
