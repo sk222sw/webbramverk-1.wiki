@@ -5,7 +5,7 @@
 
 ## Get started
 
-1. First register a user at (bike-theft)(https://bike-theft.herokuapp.com) or use the default one below  
+1. First register a user at [bike-theft](https://bike-theft.herokuapp.com) or use the default one below  
 2. Create an app and copy the API-key.
 
 ... or you can use the default:  
