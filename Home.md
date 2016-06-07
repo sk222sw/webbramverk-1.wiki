@@ -77,3 +77,18 @@ Body:
         ]
     }
 }`
+
+**Get a theft's tags**  
+Url: https://bike-theft.herokuapp.com/api/thefts/:id/tags  
+Method: GET  
+
+**Get a theft's position**  
+Url: https://bike-theft.herokuapp.com/api/thefts/:id/positions  
+Method: GET  
+
+**Get all tags**  
+Url: https://bike-theft.herokuapp.com/api/tags  
+Method: GET  
+
+**Get one tag**  
+Url: https://bike-theft.herokuapp.com/api/tags/:id
